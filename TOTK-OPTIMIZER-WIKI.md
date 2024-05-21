@@ -7,8 +7,8 @@
 - This project primarily focuses on the mod called "UltraCam" made by MaxLastBreath. This mod's primarily developed as a Graphical fidelity mod but also a dedicated freecam mod and lots of other things. The Development of this mod and the optimizer can directly be supported by donating to [Kofi](https://ko-fi.com/maxlastbreath)/[Patreon](https://www.patreon.com/MaxLastBreath) and also access to some cutting edge features early.
 - As I'm the only developer of the Optimizer and UltraCam, development is slow and can take a while to push new updates, time is an issue, the complexity of the UltraCam mod takes a long time to develop.
 
-### Frequently Asked Questions
-- Stuck on loading/Black Screen on Yuzu/Suyu ETC.
+## Frequently Asked Questions
+- ### Stuck on loading/Black Screen on Yuzu/Suyu ETC.
   1. Easiest solution is to use Ryujinx, as Ryujinx/Switch doesn't have that issue.
   2. Right Click on Tears of The Kingdom, select remove Installed UPDATE. Top Left Install To Nand and re-select your update file. This should fix the issue.
   3. If it continues to happen, you have broken key files. Consider re-dumping your key files.
