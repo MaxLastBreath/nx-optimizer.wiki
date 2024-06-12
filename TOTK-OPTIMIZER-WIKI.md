@@ -12,6 +12,8 @@
   1. Easiest solution is to use Ryujinx, as Ryujinx/Switch doesn't have that issue.
   2. Right Click on Tears of The Kingdom, select remove Installed UPDATE. Top Left Install To Nand and re-select your update file. This should fix the issue.
   3. If it continues to happen, you have broken key files. Consider re-dumping your key files.
+- ### Ryujinx Crashing..
+  1. Check if you have "Use Alternative Layout (Developers)" Enabled. Under System settings.
 - ### X Cheat doesn't work etc.
   - I don't maintain the cheats as they weren't created by me, some of the emulators cannot read cheats correctly too.
 - ### Mod not applied to Emulator.
